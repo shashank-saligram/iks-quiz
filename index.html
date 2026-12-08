@@ -318,7 +318,7 @@ function submitQuiz() {
 
 function showReview(score) {
   let html = `<h2>Review</h2>
-              <div class="score-box">Your final score: ${score} / ${quizData.length}</div>`;
+              <div class="score-box">Your final score: ${score} / ${quizData.length}</div>
               <button id="restart2">Restart Quiz</button>`;
 
   quizData.forEach((q, idx) => {
@@ -346,6 +346,7 @@ function showReview(score) {
     });
     html += '</div>';
   });
+
   document.getElementById('result').innerHTML = html;
 
   document.getElementById('restart2').addEventListener('click', () => {
